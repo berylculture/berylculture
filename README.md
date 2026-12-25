@@ -10,6 +10,10 @@
 - 知识库、文档生产、多 Agent 协作，这三件事是我这两年一直在打磨的方向
 - 关注 Agent 的记忆机制、文档处理管线、以及它们真正落地干活的边界
 
+## 项目
+
+- **[time-travel-sandbox](https://github.com/berylculture/time-travel-sandbox)** — 穿越沙盒：LLM 驱动的回合制中文历史游戏。选项推进 + 12 项指标面板 + 多存档，DeepSeek API 或本地 Ollama 都能跑（Flask + 原生 JS）
+
 ## 身份
 
 - 知乎「Derek.Du · AI 文档顾问」
