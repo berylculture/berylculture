@@ -1,5 +1,8 @@
 # Derek.Du · AI 文档顾问
 
+[![Stars](https://img.shields.io/github/stars/berylculture/time-travel-sandbox?style=flat&label=stars)](https://github.com/berylculture/time-travel-sandbox/stargazers)
+[![Forks](https://img.shields.io/github/forks/berylculture/time-travel-sandbox?style=flat&label=forks)](https://github.com/berylculture/time-travel-sandbox/forks)
+
 从画界面到管 AI，19 年产品人。
 
 ## 我在做什么
